@@ -8,18 +8,9 @@ Hello. My name is **Chris Cusack**. I am an Instructor, Applications Architect, 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-    <a href="https://twitter.com/riptidesoftwar1" target="_blank">
-        <img src="media/twitter.svg" alt="Twitter" width="50" height="50" style="vertical-align: middle;" />
-    </a>
-    <a href="https://www.linkedin.com/company/riptide-software" target="_blank">
-        <img src="media/linkedin.svg" alt="LinkedIn" width="50" height="50" style="vertical-align: middle;" />
-    </a>
-    <a href="https://www.instagram.com/chrisecusack/" target="_blank">
-        <img src="media/instagram.svg" alt="Instagram" width="50" height="50" style="vertical-align: middle;" />
-    </a>
-    <a href="https://chris.riptidesoftware.io" target="_blank">
-        <img src="media/riptide.png" alt="Riptide Software" width="35" height="35" style="vertical-align: middle;" />
-    </a>
+<a href="https://twitter.com/riptidesoftwar1" target="blank"><img align="center" src="media/twitter.svg" alt="" height="50" width="50" /></a>
+<a href="https://www.linkedin.com/company/riptide-software" target="blank"><img align="center" src="media/linkedin.svg" alt="" height="50" width="50" /></a>
+<a href="https://www.instagram.com/chrisecusack/" target="blank"><img align="center" src="media/instagram.svg" alt="" height="50" width="50" /></a>
 </p>
 
 ### <h1 align="center" id="heading">Tech Stack</h1>
