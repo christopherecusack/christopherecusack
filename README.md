@@ -88,7 +88,6 @@ Hello. My name is **Chris Cusack**. I am an Instructor, Applications Architect, 
 
 <div align="center">
 
-![Chris's GitHub stats](https://github-readme-stats.vercel.app/api?username=christopherecusack&count_private=true&show_icons=true&theme=radical)
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=christopherecusack&theme=radical)](https://git.io/streak-stats)
 
 </div>
